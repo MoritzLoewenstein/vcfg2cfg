@@ -82,9 +82,9 @@
 				<li>Drop your VCFG files below</li>
 				<li>Download the generated autoexec.cfg</li>
 				<li>
-					Place it in: <code
-						>SteamLibrary\steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg\</code
-					> to use for all users
+					Place it in: <code>
+						SteamLibrary\steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg\
+					</code> to use for all users
 				</li>
 			</ol>
 			<p class="note">
